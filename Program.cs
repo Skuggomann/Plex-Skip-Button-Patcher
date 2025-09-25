@@ -72,6 +72,8 @@ namespace PlexSkipButtonPatcher
             List<string> Folders = new List<string> {
                 @"C:\Program Files\Plex\Plex\web-client",
                 @"C:\Program Files (x86)\Plex\Plex\web-client",
+                @"C:\Program Files\Plex\Plex Media Server\Resources\Plug-ins-f737b826c\WebClient.bundle\Contents\Resources",
+                @"C:\Program Files (x86)\Plex\Plex Media Server\Resources\Plug-ins-f737b826c\WebClient.bundle\Contents\Resources",
             };
 
             foreach (string Folder in Folders)
